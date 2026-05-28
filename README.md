@@ -61,3 +61,17 @@ Only at this absolute deepest layer does the engine finally iterate. It checks t
 > **Architecture Visualization:** The diagram below illustrates how the lexicographically sorted data is structured within the heap, demonstrating the fixed roots and the dynamic sparse-to-dense memory mapping of the N-ary tree.
 <img width="781" height="523" alt="lexitree" src="https://github.com/user-attachments/assets/b1e2be4b-9c9c-4930-9fbe-6f6ec14e828b" />
 
+## 📊 Output
+
+### Data representation in the system
+
+> **System Data View:** The snapshot below displays how the data is internally represented and structured within the system before a query is executed.
+
+<img width="322" height="206" alt="datarep" src="https://github.com/user-attachments/assets/7c77148c-6733-4ffa-9019-198e952d56bf" />
+
+
+### The result bypassing several iterations
+
+> **Query Execution:** This snapshot highlights the jump indexing in action, showing the console output where the engine bypasses standard iterations to land directly on the target word cluster.
+
+<img width="252" height="80" alt="lexioutput" src="https://github.com/user-attachments/assets/7bec79e8-d910-4508-b699-2c1135c02c3a" />
