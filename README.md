@@ -3,7 +3,7 @@
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Memory Management](https://img.shields.io/badge/Memory-Custom_Dynamic_Allocation-orange?style=for-the-badge)
 ![Data Structure](https://img.shields.io/badge/Data_Structure-N--ary_Tree-brightgreen?style=for-the-badge)
-![Algorithm](https://img.shields.io/badge/Algorithm-Bitwise_Shift--Or-blueviolet?style=for-the-badge)
+
 
 > A custom-built C++ search engine utilizing an N-ary tree indexing algorithm for rapid data retrieval. Features custom dynamic memory allocation, disk serialization for persistent caching, and bitwise pattern matching to achieve extremely low-latency queries across large text datasets.
 
