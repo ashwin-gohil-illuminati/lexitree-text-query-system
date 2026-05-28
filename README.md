@@ -55,3 +55,9 @@ During initialization, the engine recorded the exact row boundaries of the memor
 Through pure memory offsets—and zero search loops—the engine has narrowed a massive dictionary down to a micro-cluster of just a few related words (e.g., *trap*, *trapeze*, *trapezie*, *trapper*).
 
 Only at this absolute deepest layer does the engine finally iterate. It checks the first row (*trap*), moves to the second (*trapeze*), and hits the match on the third row (*trapezie*). By mathematically calculating the landing pad using index translation rather than string comparison, the engine reduces search times from thousands of iterations down to three.
+
+## 🧠 Lexical Tree in the Heap
+
+> **Architecture Visualization:** The diagram below illustrates how the lexicographically sorted data is structured within the heap, demonstrating the fixed roots and the dynamic sparse-to-dense memory mapping of the N-ary tree.
+<img width="781" height="523" alt="lexitree" src="https://github.com/user-attachments/assets/b1e2be4b-9c9c-4930-9fbe-6f6ec14e828b" />
+
